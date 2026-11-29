@@ -18,6 +18,7 @@ Every entry has the exact install command, copied from the tool's own README.
 - [📚 Research, writing & marketing](#research-writing-marketing)
 - [✍️ Prompts that work everywhere](#prompts-that-work-everywhere)
 - [⚡ Dev productivity](#dev-productivity)
+- [💸 Free alternatives to paid tools](#free-alternatives-to-paid-tools)
 
 ## 🧩 Claude Code plugins & skills
 
@@ -283,6 +284,74 @@ The ones we use daily.
 Ctrl+D  next match      Alt+Up/Down  move line
 Ctrl+P  quick open      Win+V        clipboard history
 F2      rename symbol   Ctrl+Shift+L select all matches
+```
+
+## 💸 Free alternatives to paid tools
+
+### [Dyad (instead of Lovable / v0 / Bolt)](https://github.com/dyad-sh/dyad) ![stars](https://img.shields.io/github/stars/dyad-sh/dyad?style=social)
+
+Local, open-source AI app builder. Describe the app and it builds it on your own machine. Bring your own AI key, no sign-up.  
+🎬 Video keyword: **BUILD**
+
+```
+# download for Mac or Windows:
+https://www.dyad.sh/#download
+```
+
+### [Cline (instead of Cursor)](https://github.com/cline/cline) ![stars](https://img.shields.io/github/stars/cline/cline?style=social)
+
+Open-source coding agent for VS Code, the terminal and desktop. Edits files across the project, runs commands, asks before every change. Works with any model.  
+🎬 Video keyword: **CLINE**
+
+```
+npm i -g cline
+```
+
+### [n8n (instead of Zapier)](https://github.com/n8n-io/n8n) ![stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social)
+
+Self-hosted workflow automation with 1500+ integrations and built-in AI agents. Fair-code license, needs Docker.  
+🎬 Video keyword: **FLOW**
+
+```
+curl -fsSL https://get.n8n.io | sh
+```
+
+### [Vane, formerly Perplexica (instead of Perplexity)](https://github.com/ItzCrazyKns/Vane) ![stars](https://img.shields.io/github/stars/ItzCrazyKns/Vane?style=social)
+
+Open-source AI answering engine that searches the web and cites its sources, running on your own hardware with Ollama, Claude, OpenAI, Gemini or Groq.  
+🎬 Video keyword: **SEARCH**
+
+```
+docker run -d -p 3000:3000 -v vane-data:/home/vane/data --name vane itzcrazykns1337/vane:latest
+```
+
+### [Coolify (instead of Vercel / Heroku / Netlify)](https://github.com/coollabsio/coolify) ![stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social)
+
+Open-source, self-hosted platform for deploying apps, databases and services on your own server. Nothing is locked behind a paywall.  
+🎬 Video keyword: **DEPLOY**
+
+```
+curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash
+```
+
+### [Bruno (instead of Postman)](https://github.com/usebruno/bruno) ![stars](https://img.shields.io/github/stars/usebruno/bruno?style=social)
+
+Open-source, offline-only API client. Collections are plain files in your project, versioned with Git. No cloud sync.  
+🎬 Video keyword: **BRUNO**
+
+```
+# download:
+https://www.usebruno.com/downloads
+```
+
+### [Ollama + Open WebUI (instead of ChatGPT)](https://github.com/ollama/ollama) ![stars](https://img.shields.io/github/stars/ollama/ollama?style=social)
+
+Run AI models on your own laptop with Ollama, then add Open WebUI (github.com/open-webui/open-webui) for a ChatGPT-style chat window. Chats stay on your machine.  
+🎬 Video keyword: **LOCAL**
+
+```
+curl -fsSL https://ollama.com/install.sh | sh
+ollama run gemma4
 ```
 
 ## Contributing

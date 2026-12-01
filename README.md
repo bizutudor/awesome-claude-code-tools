@@ -298,7 +298,7 @@ Local, open-source AI app builder. Describe the app and it builds it on your own
 https://www.dyad.sh/#download
 ```
 
-### [Cline (instead of Cursor)](https://github.com/cline/cline) ![stars](https://img.shields.io/github/stars/cline/cline?style=social)
+### [Cline (instead of Cursor, now Grok Build)](https://github.com/cline/cline) ![stars](https://img.shields.io/github/stars/cline/cline?style=social)
 
 Open-source coding agent for VS Code, the terminal and desktop. Edits files across the project, runs commands, asks before every change. Works with any model.  
 🎬 Video keyword: **CLINE**

@@ -354,6 +354,96 @@ curl -fsSL https://ollama.com/install.sh | sh
 ollama run gemma4
 ```
 
+### [AppFlowy (instead of Notion)](https://github.com/AppFlowy-IO/AppFlowy) ![stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social)
+
+The open-source alternative to Notion: an AI workspace where your data stays under your control. Desktop, iPhone, Android, self-hostable.  
+🎬 Video keyword: **WORKSPACE**
+
+```
+# download for Mac, Windows or Linux:
+https://github.com/AppFlowy-IO/AppFlowy/releases
+```
+
+### [Penpot (instead of Figma)](https://github.com/penpot/penpot) ![stars](https://img.shields.io/github/stars/penpot/penpot?style=social)
+
+Open-source design platform you can self-host. CSS Grid and Flex layouts, native design tokens, and an MCP server so AI tools can read your designs.  
+🎬 Video keyword: **PENPOT**
+
+```
+# self-hosting guide:
+https://help.penpot.app/technical-guide/getting-started/
+```
+
+### [Umami (instead of Google Analytics)](https://github.com/umami-software/umami) ![stars](https://img.shields.io/github/stars/umami-software/umami?style=social)
+
+Open-source, privacy-first web and product analytics with no cookies. Self-host with Docker or use their cloud.  
+🎬 Video keyword: **STATS**
+
+```
+git clone https://github.com/umami-software/umami.git
+cd umami
+docker compose up -d
+```
+
+### [ComfyUI (instead of Midjourney)](https://github.com/comfyanonymous/ComfyUI) ![stars](https://img.shields.io/github/stars/comfyanonymous/ComfyUI?style=social)
+
+Modular AI engine for images, video, 3D and audio with a visual node graph. Runs locally on Windows, Mac and Linux.  
+🎬 Video keyword: **COMFY**
+
+```
+# desktop app:
+https://www.comfy.org/download
+```
+
+### [NocoDB (instead of Airtable)](https://github.com/nocodb/nocodb) ![stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social)
+
+A spreadsheet interface for your database, with Grid, Gallery, Form, Kanban and Calendar views. Starts with one Docker command.  
+🎬 Video keyword: **TABLES**
+
+```
+docker run -d --name noco -v "$(pwd)"/nocodb:/usr/app/data/ -p 8080:8080 nocodb/nocodb:latest
+```
+
+### [Immich (instead of Google Photos)](https://github.com/immich-app/immich) ![stars](https://img.shields.io/github/stars/immich-app/immich?style=social)
+
+Self-hosted photo and video management: automatic phone backup, search by faces and objects, albums and shared albums, mobile and web apps.  
+🎬 Video keyword: **PHOTOS**
+
+```
+# install guide:
+https://docs.immich.app/install/requirements
+```
+
+### [Plane (instead of Jira)](https://github.com/makeplane/plane) ![stars](https://img.shields.io/github/stars/makeplane/plane?style=social)
+
+Open-source project management: work items, cycles, modules, views, pages and analytics. Free cloud account or self-hosted.  
+🎬 Video keyword: **PLANE**
+
+```
+# self-hosting guides:
+https://developers.plane.so/self-hosting/overview
+```
+
+### [Cap (instead of Loom)](https://github.com/CapSoftware/Cap) ![stars](https://img.shields.io/github/stars/CapSoftware/Cap?style=social)
+
+The open-source alternative to Loom: record screen, camera and mic, get an instant share link, edit with zooms and captions. Imports Loom videos.  
+🎬 Video keyword: **RECORD**
+
+```
+# download for Mac, Windows or Linux:
+https://cap.so/download
+```
+
+### [Whisper (instead of paid transcription)](https://github.com/openai/whisper) ![stars](https://img.shields.io/github/stars/openai/whisper?style=social)
+
+OpenAI's open-source speech recognition model: multilingual transcription and speech translation into English, running on your own machine.  
+🎬 Video keyword: **WHISPER**
+
+```
+pip install -U openai-whisper
+whisper audio.mp3 --model turbo
+```
+
 ## Contributing
 
 Know a free Claude tool that deserves a spot? Open an issue with the repo link and what it does.

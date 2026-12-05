@@ -3,7 +3,7 @@
 Free Claude Code plugins, skills, agents and prompts, each one tested and explained in a 30-second video.
 Every entry has the exact install command, copied from the tool's own README.
 
-📺 New tools every day on [Instagram @tudordigitalsystems](https://www.instagram.com/tudordigitalsystems/) and [TikTok @claude.code.ai.to](https://www.tiktok.com/@claude.code.ai.to).  
+📺 New tools every day on [Instagram @tudordigitalsystems.en](https://www.instagram.com/tudordigitalsystems/) and [TikTok @claude.code.ai.to](https://www.tiktok.com/@claude.code.ai.to).  
 🌐 Made by [Tudor Digital Systems](https://www.tudordigitalsystems.fr): thought by a human, accelerated by AI.
 
 > Comment the **keyword** under the matching video on Instagram and you get the full guide in DM.
